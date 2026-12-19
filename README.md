@@ -50,8 +50,11 @@ python 01_basics/01_variables/01_variables.py
 | [`06_args`](03_functions/06_args) | `*args` | listar jogadores, somar gols, convocação |
 | [`07_kwargs`](03_functions/07_kwargs) | `**kwargs` | ficha de jogador, cadastro de time |
 | [`08_args_and_kwargs`](03_functions/08_args_and_kwargs) | `*args` + `**kwargs` | súmula de partida |
-| [`09_unpacking`](03_functions/09_unpacking) | Desempacotamento | `montar_confronto(*times)` |
-| [`10_exercises`](03_functions/10_exercises) | Exercícios aplicados | pedido com desconto, consumo, meta de vendas, entrega, empréstimo |
+| [`09_unpacking`](03_functions/09_unpacking) | Desempacotamento | `montar_confronto(*times)`, média com bônus, ficha com `**jogador`, gols de dois tempos |
+| [`10_positional_only`](03_functions/10_positional_only) | Parâmetros só posicionais (`/`) | registro de placar |
+| [`11_keyword_only`](03_functions/11_keyword_only) | Parâmetros só nomeados (`*`) | cadastro de jogador titular/reserva |
+| [`12_full_signature`](03_functions/12_full_signature) | Assinatura completa | `/`, `*eventos`, nomeados e `**informacoes` no registro de um jogo |
+| [`13_exercises`](03_functions/13_exercises) | Exercícios aplicados | pedido com desconto, consumo, meta de vendas, entrega, empréstimo |
 
 ## 🧩 Convenções
 

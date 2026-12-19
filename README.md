@@ -1,4 +1,4 @@
-# ⚽ python-lab
+# ⚽ Python Lab
 
 Laboratório de estudos de **Python**: exemplos curtos e exercícios práticos, do básico às funções, todos com o tema **futebol e Copa do Mundo** — seleções, jogadores, gols, figurinhas e partidas.
 

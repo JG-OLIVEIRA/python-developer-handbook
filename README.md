@@ -1,6 +1,6 @@
-# ⚽Trilha de Python
+# ⚽ Python Developer Handbook
 
-Trilha de estudos de **Python**: exemplos curtos e exercícios práticos, do básico às funções, todos com o tema **futebol e Copa do Mundo** — seleções, jogadores, gols, figurinhas e partidas.
+Handbook de **Python**: exemplos curtos e exercícios práticos, do básico às funções, todos com o tema **futebol e Copa do Mundo** — seleções, jogadores, gols, figurinhas e partidas.
 
 Cada arquivo é um programa independente e focado em um único conceito, numerado na ordem de estudo.
 
@@ -9,14 +9,14 @@ Cada arquivo é um programa independente e focado em um único conceito, numerad
 Requer **Python 3.10+** (os exemplos usam `match/case`).
 
 ```bash
-git clone https://github.com/JG-OLIVEIRA/python-lab.git
-cd python-lab
+git clone https://github.com/JG-OLIVEIRA/python-developer-handbook.git
+cd python-developer-handbook
 python 01_basics/01_variables/01_variables.py
 ```
 
 > Alguns programas são interativos e usam `input()` — responda no terminal.
 
-## 🗺️ Trilha de estudos
+## 🗺️ Conteúdo
 
 ### 1. Fundamentos — [`01_basics`](01_basics)
 

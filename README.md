@@ -1,26 +1,26 @@
-# ⚽ Python Developer Handbook
+# ⚽ Python Exercises
 
-Handbook de **Python**: exemplos curtos e exercícios práticos, do básico às funções, todos com o tema **futebol e Copa do Mundo** — seleções, jogadores, gols, figurinhas e partidas.
+Repositório de **exercícios de Python**, do básico às funções, todos com o tema **futebol e Copa do Mundo** — seleções, jogadores, gols, figurinhas e partidas.
 
-Cada arquivo é um programa independente e focado em um único conceito, numerado na ordem de estudo.
+Cada arquivo é um exercício independente, focado em praticar um único conceito, e numerado na ordem sugerida de resolução.
 
 ## 🚀 Como executar
 
-Requer **Python 3.10+** (os exemplos usam `match/case`).
+Requer **Python 3.10+** (alguns exercícios usam `match/case`).
 
 ```bash
-git clone https://github.com/JG-OLIVEIRA/python-developer-handbook.git
-cd python-developer-handbook
+git clone https://github.com/JG-OLIVEIRA/python-exercises.git
+cd python-exercises
 python 01_basics/01_variables/01_variables.py
 ```
 
-> Alguns programas são interativos e usam `input()` — responda no terminal.
+> Alguns exercícios são interativos e usam `input()` — responda no terminal.
 
-## 🗺️ Conteúdo
+## 🗺️ Exercícios
 
 ### 1. Fundamentos — [`01_basics`](01_basics)
 
-| Pasta | Assunto | Exemplos |
+| Pasta | Assunto | Exercícios |
 |---|---|---|
 | [`01_variables`](01_basics/01_variables) | Variáveis | dados de uma seleção |
 | [`02_types`](01_basics/02_types) | Tipos de dados | `type()`, `isinstance()`, conversão com `int()` |
@@ -31,7 +31,7 @@ python 01_basics/01_variables/01_variables.py
 
 ### 2. Estruturas de dados — [`02_data_structures`](02_data_structures)
 
-| Pasta | Assunto | Exemplos |
+| Pasta | Assunto | Exercícios |
 |---|---|---|
 | [`01_lists`](02_data_structures/01_lists) | Listas | álbum de figurinhas com menu |
 | [`02_dictionaries`](02_data_structures/02_dictionaries) | Dicionários | placar de uma partida |
@@ -40,7 +40,7 @@ python 01_basics/01_variables/01_variables.py
 
 ### 3. Funções — [`03_functions`](03_functions)
 
-| Pasta | Assunto | Exemplos |
+| Pasta | Assunto | Exercícios |
 |---|---|---|
 | [`01_defining_functions`](03_functions/01_defining_functions) | Definindo funções | `def` e chamada |
 | [`02_parameters`](03_functions/02_parameters) | Parâmetros | type hints, ordem dos argumentos posicionais |
@@ -54,13 +54,13 @@ python 01_basics/01_variables/01_variables.py
 | [`10_positional_only`](03_functions/10_positional_only) | Parâmetros só posicionais (`/`) | registro de placar |
 | [`11_keyword_only`](03_functions/11_keyword_only) | Parâmetros só nomeados (`*`) | cadastro de jogador titular/reserva |
 | [`12_full_signature`](03_functions/12_full_signature) | Assinatura completa | `/`, `*eventos`, nomeados e `**informacoes` no registro de um jogo |
-| [`13_exercises`](03_functions/13_exercises) | Exercícios aplicados | pedido com desconto, consumo, meta de vendas, entrega, empréstimo |
+| [`13_exercises`](03_functions/13_exercises) | Problemas aplicados | pedido com desconto, consumo, meta de vendas, entrega, empréstimo |
 
 ## 🧩 Convenções
 
-- **Pastas e arquivos** com prefixo numérico (`01_`, `02_`…) indicam a ordem sugerida de estudo.
+- **Pastas e arquivos** com prefixo numérico (`01_`, `02_`…) indicam a ordem sugerida de resolução.
 - **Nomes de arquivos** em inglês; **código e mensagens** em português.
-- Funções com **type hints** e **docstrings** no estilo Google a partir do módulo de funções.
+- Funções com **type hints** e **docstrings** no estilo Google a partir dos exercícios de funções.
 
 ## 📄 Licença
 
